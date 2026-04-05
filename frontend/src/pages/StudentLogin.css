@@ -1,0 +1,80 @@
+/* STUDENT LOGIN PAGE */
+
+.student-login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(
+    135deg,
+    #134e5e 0%,
+    #216a7a 50%,
+    #71b280 100%
+  );
+  font-family: "Segoe UI", sans-serif;
+}
+
+.student-login-card {
+  width: 380px;
+  background: rgba(255, 255, 255, 0.92);
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.30);
+}
+
+.student-login-card h3 {
+  text-align: center;
+  color: #134e5e;
+  margin-bottom: 20px;
+}
+
+.student-login-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #cfe7e2;
+  font-size: 15px;
+  transition: all 0.25s ease;
+}
+
+.student-login-card input:focus {
+  outline: none;
+  border-color: #216a7a;
+  box-shadow: 0 0 0 2px rgba(33,106,122,0.25);
+}
+
+.student-login-card button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #134e5e, #216a7a);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.student-login-card button:hover {
+  background: linear-gradient(135deg, #0f3f4c, #1a5c69);
+  box-shadow: 0 8px 20px rgba(19,78,94,0.45);
+}
+
+.student-login-error {
+  color: #0f3f4c;
+  text-align: center;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+.student-login-register {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.student-login-register a {
+  color: #134e5e;
+  font-weight: bold;
+  text-decoration: none;
+}

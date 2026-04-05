@@ -1,0 +1,6 @@
+/* App-level overrides - kept minimal, index.css has the design system */
+.app-gradient { background: transparent; }
+.app-card { background: var(--card-bg, #fff); border-radius: 22px; }
+.page-title { font-size: 26px; font-weight: 800; color: #fff; margin-bottom: 6px; }
+.page-wrapper { min-height: 100vh; }
+.error-text { color: #f43f5e; font-size: 13px; margin-top: 6px; }

@@ -1,0 +1,82 @@
+.myapps-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse 70% 50% at 50% -5%, rgba(14,165,233,0.18) 0%, transparent 65%),
+    linear-gradient(160deg, #0a1628 0%, #0f1f3d 50%, #0a1628 100%);
+  padding: 32px 28px;
+}
+
+.myapps-header {
+  max-width: 1000px;
+  margin: 0 auto 28px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.myapps-title { font-size: 24px; font-weight: 800; color: #fff; }
+.myapps-count { font-size: 13px; color: rgba(255,255,255,0.45); }
+
+.myapps-grid {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 18px;
+  animation: fadeUp 0.5s ease both;
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.myapps-card {
+  background: rgba(255,255,255,0.97);
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: 0 8px 28px rgba(10,22,40,0.18);
+  border: 1px solid rgba(14,165,233,0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  position: relative;
+}
+.myapps-card:hover { transform: translateY(-4px); box-shadow: 0 16px 40px rgba(10,22,40,0.25); }
+
+.app-status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+.app-status-badge.applied  { background: #dbeafe; color: #1d4ed8; }
+.app-status-badge.selected { background: #d1fae5; color: #065f46; }
+.app-status-badge.rejected { background: #fee2e2; color: #991b1b; }
+
+.app-job-title { font-size: 17px; font-weight: 700; color: #0a1628; margin-bottom: 6px; }
+.app-company   { font-size: 13px; color: #0ea5e9; font-weight: 600; }
+
+.myapps-empty {
+  max-width: 380px;
+  margin: 80px auto;
+  text-align: center;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 20px;
+  padding: 40px 32px;
+}
+.myapps-empty h3 { color: #fff; font-size: 18px; margin-bottom: 10px; }
+.myapps-empty p  { color: rgba(255,255,255,0.5); font-size: 14px; margin-bottom: 22px; line-height: 1.6; }
+
+.myapps-loading {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255,255,255,0.5);
+  background: #0a1628;
+  font-size: 15px;
+}

@@ -1,0 +1,142 @@
+.student-dashboard-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% -5%, rgba(14,165,233,0.2) 0%, transparent 65%),
+    linear-gradient(160deg, #0a1628 0%, #0f1f3d 50%, #0a1628 100%);
+  padding: 32px 24px;
+}
+
+.dashboard-container {
+  max-width: 960px;
+  margin: 0 auto;
+  animation: fadeUp 0.5s ease both;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── TOP BAR ── */
+.dash-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 36px;
+}
+
+.dash-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.dash-logo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(14,165,233,0.4);
+  box-shadow: 0 0 0 4px rgba(14,165,233,0.1);
+  transition: transform 0.3s ease;
+}
+.dash-logo:hover { transform: scale(1.08) rotate(4deg); }
+
+.dash-brand-text h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+  margin: 0;
+}
+.dash-brand-text span {
+  font-size: 12px;
+  color: rgba(14,165,233,0.7);
+  font-weight: 500;
+}
+
+.dash-topbar-actions { display: flex; gap: 10px; align-items: center; }
+
+/* ── WELCOME BANNER ── */
+.welcome-banner {
+  background: rgba(14,165,233,0.08);
+  border: 1px solid rgba(14,165,233,0.18);
+  border-radius: 16px;
+  padding: 28px 32px;
+  margin-bottom: 32px;
+  position: relative;
+  overflow: hidden;
+}
+.welcome-banner::before {
+  content: '';
+  position: absolute;
+  top: -40px; right: -40px;
+  width: 160px; height: 160px;
+  background: radial-gradient(circle, rgba(14,165,233,0.15), transparent 70%);
+  border-radius: 50%;
+}
+
+.welcome-banner h1 {
+  font-size: 26px;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 6px;
+  letter-spacing: -0.3px;
+}
+.welcome-banner h1 span { color: #0ea5e9; }
+.welcome-banner p { font-size: 14px; color: rgba(255,255,255,0.55); margin: 0; }
+
+/* ── CARDS GRID ── */
+.dash-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.dash-card {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 18px;
+  padding: 28px 26px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  position: relative;
+  overflow: hidden;
+}
+.dash-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(14,165,233,0.06), transparent);
+  opacity: 0;
+  transition: opacity 0.25s;
+}
+.dash-card:hover { transform: translateY(-5px); border-color: rgba(14,165,233,0.3); }
+.dash-card:hover::before { opacity: 1; }
+
+.dash-card-icon {
+  font-size: 28px;
+  margin-bottom: 14px;
+  display: block;
+}
+.dash-card h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 8px;
+}
+.dash-card p {
+  font-size: 13px;
+  color: rgba(255,255,255,0.5);
+  line-height: 1.5;
+  margin: 0;
+}
+.dash-card-arrow {
+  position: absolute;
+  bottom: 20px; right: 22px;
+  font-size: 16px;
+  color: rgba(14,165,233,0.5);
+  transition: transform 0.2s, color 0.2s;
+}
+.dash-card:hover .dash-card-arrow { transform: translateX(4px); color: #0ea5e9; }
+
+.dash-card.full { grid-column: span 2; }

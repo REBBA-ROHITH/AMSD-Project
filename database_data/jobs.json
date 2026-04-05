@@ -1,0 +1,38 @@
+[{
+  "_id": {
+    "$oid": "69aef41fc24319a3ad95bd18"
+  },
+  "title": "Machine Learning Engineer",
+  "company": "Infosys",
+  "description": "Develop and deploy machine learning models for business intelligence systems.",
+  "minCGPA": 5,
+  "eligibleDepartments": [
+    "cse",
+    "aiml"
+  ],
+  "requiredSkills": [
+    "Python",
+    "Machine Learning",
+    "Deep Learning",
+    "Embedded Systems"
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69af059bc24319a3ad95bd44"
+  },
+  "title": "Machine Learning Engineer",
+  "company": "Infosys",
+  "description": "Develop ML models",
+  "minCGPA": 5,
+  "eligibleDepartments": [
+    "cse",
+    "aiml"
+  ],
+  "requiredSkills": [
+    "Python",
+    "Machine Learning"
+  ],
+  "__v": 0
+}]

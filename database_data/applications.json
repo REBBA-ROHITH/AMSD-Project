@@ -1,0 +1,38 @@
+[{
+  "_id": {
+    "$oid": "69afa1edef65777c87811bec"
+  },
+  "student": {
+    "$oid": "69aef12dc24319a3ad95bd0b"
+  },
+  "job": {
+    "$oid": "69aef41fc24319a3ad95bd18"
+  },
+  "status": "approved",
+  "createdAt": {
+    "$date": "2026-03-10T04:45:33.554Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-10T04:46:48.747Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69afa209ef65777c87811bf0"
+  },
+  "student": {
+    "$oid": "69aef12dc24319a3ad95bd0b"
+  },
+  "job": {
+    "$oid": "69af059bc24319a3ad95bd44"
+  },
+  "status": "approved",
+  "createdAt": {
+    "$date": "2026-03-10T04:46:01.104Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-10T04:46:52.056Z"
+  },
+  "__v": 0
+}]

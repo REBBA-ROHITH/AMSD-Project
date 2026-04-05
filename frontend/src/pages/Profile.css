@@ -1,0 +1,201 @@
+.profile-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse 70% 50% at 50% -5%, rgba(14,165,233,0.18) 0%, transparent 65%),
+    linear-gradient(160deg, #0a1628 0%, #0f1f3d 50%, #0a1628 100%);
+  padding: 32px 24px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.profile-container {
+  width: 100%;
+  max-width: 520px;
+  animation: fadeUp 0.5s ease both;
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.profile-back { margin-bottom: 20px; }
+
+.profile-card {
+  background: rgba(255,255,255,0.97);
+  border-radius: 22px;
+  padding: 36px 32px;
+  box-shadow: 0 20px 60px rgba(10,22,40,0.3);
+  border: 1px solid rgba(14,165,233,0.08);
+}
+
+/* Avatar */
+.profile-avatar-wrap {
+  position: relative;
+  width: 100px;
+  margin: 0 auto 20px;
+}
+.profile-avatar {
+  width: 100px; height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #e2e8f0;
+  box-shadow: 0 6px 20px rgba(10,22,40,0.15);
+  display: block;
+}
+.avatar-edit-btn {
+  position: absolute;
+  bottom: 2px; right: 2px;
+  width: 30px; height: 30px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #0ea5e9, #0284c7);
+  color: #fff;
+  border: 2px solid #fff;
+  font-size: 13px;
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+.avatar-edit-btn:hover { transform: scale(1.1); }
+
+.profile-name {
+  text-align: center;
+  font-size: 20px;
+  font-weight: 800;
+  color: #0a1628;
+  margin-bottom: 4px;
+}
+.profile-dept {
+  text-align: center;
+  font-size: 13px;
+  color: #0ea5e9;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+/* Info rows */
+.profile-info { display: flex; flex-direction: column; gap: 12px; margin-bottom: 24px; }
+
+.info-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  background: #f8fafc;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+}
+.info-icon { font-size: 16px; }
+.info-label { font-size: 11px; color: #94a3b8; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; }
+.info-value { font-size: 14px; font-weight: 600; color: #1e293b; }
+
+/* Skills */
+.skills-section h3 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #334155;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.skills-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.skill-tag {
+  background: #f0f9ff;
+  color: #0369a1;
+  border: 1px solid #bae6fd;
+  padding: 5px 13px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Crop overlay */
+.crop-overlay {
+  margin-bottom: 20px;
+  background: #f8fafc;
+  border-radius: 14px;
+  padding: 16px;
+  border: 1px solid #e2e8f0;
+}
+.crop-container { position: relative; width: 100%; height: 260px; border-radius: 10px; overflow: hidden; }
+.zoom-slider { width: 100%; margin: 12px 0; }
+.crop-actions { display: flex; gap: 10px; }
+
+/* ── Add these rules to your existing Profile.css ── */
+
+/* Edit inputs */
+.edit-input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1.5px solid #6366f1;
+  border-radius: 8px;
+  background: #1e293b;
+  color: #f1f5f9;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+.edit-input:focus {
+  border-color: #818cf8;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+}
+
+.edit-input.edit-name {
+  font-size: 22px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 4px;
+}
+
+/* Edit controls row */
+.edit-controls {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin: 12px 0 4px;
+}
+
+/* Secondary button (Edit Profile) */
+.btn-secondary {
+  background: transparent;
+  border: 1.5px solid #6366f1;
+  color: #818cf8;
+  padding: 8px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.btn-secondary:hover {
+  background: rgba(99, 102, 241, 0.12);
+  color: #a5b4fc;
+}
+
+/* Hint text under skills input */
+.edit-hint {
+  font-size: 11px;
+  color: #64748b;
+  margin: 4px 0 0;
+}
+
+/* Success message */
+.save-message {
+  background: rgba(34, 197, 94, 0.15);
+  border: 1px solid rgba(34, 197, 94, 0.4);
+  color: #4ade80;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 13px;
+  text-align: center;
+  margin-bottom: 10px;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

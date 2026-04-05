@@ -1,0 +1,25 @@
+[{
+  "_id": {
+    "$oid": "69aef12dc24319a3ad95bd0b"
+  },
+  "name": "Rokkam Surya Kiran",
+  "email": "surya@gmail.com",
+  "password": "$2b$10$Uzpw/wKDCTlQfpZPQzVgbeEnV59CIsTQ68eYXUmdw/fwVfyPOu4xm",
+  "department": "aiml",
+  "cgpa": 7,
+  "gender": "male",
+  "skills": [
+    "Machine Learning",
+    "Python",
+    "SQL",
+    "Deep Learning"
+  ],
+  "profileImage": "",
+  "createdAt": {
+    "$date": "2026-03-09T16:11:25.349Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-09T16:11:25.349Z"
+  },
+  "__v": 0
+}]
